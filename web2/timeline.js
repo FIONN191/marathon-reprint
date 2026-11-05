@@ -1,0 +1,33 @@
+import { sInit, sDefrag, sEval, sScan, sLink, sMemory, sBuffer, sAssert, sInhabit, sShell, sPsyche, sTransfer, sBio, sStandby } from './shots/v2a.js';
+import { sSystem, sUesc, sSpire, sPixel, sSurface, sDropzone, sField, sWarning, sSubopt, sComplete, sHead, sLogo } from './shots/v2b.js';
+const px = (beats = 0.5) => ({ kind: 'pixel', beats });
+export const TIMELINE = [
+  { from: 0, to: 8, shot: sInit() },
+  { from: 8, to: 16, shot: sDefrag(), trans: px(0.5) },
+  { from: 16, to: 24, shot: sEval() },
+  { from: 24, to: 32, shot: sScan(), trans: px(0.5) },
+  { from: 32, to: 40, shot: sLink() },
+  { from: 40, to: 48, shot: sMemory(), trans: px(0.25) },
+  { from: 48, to: 56, shot: sBuffer({ from: 4, to: 26 }) },
+  { from: 56, to: 64, shot: sAssert() },
+  { from: 64, to: 72, shot: sInhabit(), trans: px(0.5) },
+  { from: 72, to: 80, shot: sShell() },
+  { from: 80, to: 88, shot: sPsyche() },
+  { from: 88, to: 96, shot: sTransfer(), trans: px(0.5) },
+  { from: 96, to: 104, shot: sBio() },
+  { from: 104, to: 112, shot: sStandby() },
+  { from: 112, to: 128, shot: sSystem() },
+  { from: 128, to: 136, shot: sUesc() },
+  { from: 136, to: 144, shot: sSpire(), trans: px(0.5) },
+  { from: 144, to: 152, shot: sPixel() },
+  { from: 152, to: 160, shot: sSurface(), trans: px(0.5) },
+  { from: 160, to: 168, shot: sDropzone() },
+  { from: 168, to: 184, shot: sField(), trans: px(0.5) },
+  { from: 184, to: 192, shot: sWarning() },
+  { from: 192, to: 200, shot: sSubopt() },
+  { from: 200, to: 208, shot: sBuffer({ from: 78, to: 100, big: true }), trans: px(0.5) },
+  { from: 208, to: 216, shot: sComplete() },
+  { from: 216, to: 224, shot: sHead(), trans: px(0.5) },
+  { from: 224, to: 232, shot: sHead({ countdown: true }) },
+  { from: 232, to: 252, shot: sLogo() },
+];

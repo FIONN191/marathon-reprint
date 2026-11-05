@@ -1,0 +1,15 @@
+node_modules/
+out/
+.DS_Store
+__pycache__/
+audio/.venv/
+audio/out/
+audio/voice/
+audio/voice2/
+audio/score*.json
+web/assets/models/
+web/assets/fonts/
+*.mp4
+*.mov
+*.wav
+*.aiff
